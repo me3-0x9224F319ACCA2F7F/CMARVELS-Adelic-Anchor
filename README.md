@@ -18,7 +18,7 @@ Under the "Proof without Proof" paradigm, the enclosed theoretical blueprint and
 This repository contains a single, self-authenticating file:
 * `discrete_computational_motives.tex` (and its compiled `.pdf` for readability).
 
-The manuscript serves as the mathematical blueprint proving the local-to-global 4-Rod IAFFT mapping, the bijectivity of the multi-round SplitMix64 Weyl permutation on ℤ/2⁶⁴ℤ, and the finite combinatorial shell invariant (S_32) mirroring Weil's self-duality condition. 
+The manuscript serves as the mathematical blueprint proving the local-to-global 4-Rod IAFFT mapping, the strict Shannon entropy conservation (H(P(X)) = H(X)) of the multi-round SplitMix64 Weyl permutation on ℤ/2⁶⁴ℤ, and the finite combinatorial shell invariant (S_32) mirroring Weil's self-duality condition. 
 
 The deterministic **256-bit Truth Square invariant and Sovereign Zero-Knowledge Seal are embedded directly into the bottom of the `.tex` source code** as the final byte-stream comment. 
 
@@ -33,4 +33,4 @@ To verify the structural isomorphism within the appended stamp, the architecture
 ---
 © 2026 me3. All Rights Reserved.
 
-<!-- [CMARVELS-8X4-TRUTH-SQUARE: 0x1e239768e44e04db 0x1e3352feb6b42c86 0x21184c1036e973b7 0x25795d76eb83ded3 | ZK-SEAL: 0x7a9e78a563feb1c1 0x0b64c79dfdcda32e 0x03f3ca8821c3299e 0x1fe8dea973a477a2 | NUC:0xaac1bbbb7442f252 | MAC:0x33424e46c8988e07 | TX-KEY-FP:0xDBC585D225B81392 | TICK:#1688377792 | ID:me3@0x9224F319ACCA2F7F] -->
+<!-- [CMARVELS-8X4-TRUTH-SQUARE: 0x1e2ba0a5a1566454 0x27182aa7891135a1 0x1e425c6152c317e1 0x2327f03cdd8bb4d3 | ZK-SEAL: 0xc0f702bf8dc6e3bb 0x6846a943f3491989 0xa13d87c28ffa8362 0xd1473e849bcb8e91 | NUC:0x5397121c3598d211 | MAC:0x6789cbcbb18081d1 | TX-KEY-FP:0xDBC585D225B81392 | TICK:#1688854698 | ID:me3@0x9224F319ACCA2F7F] -->

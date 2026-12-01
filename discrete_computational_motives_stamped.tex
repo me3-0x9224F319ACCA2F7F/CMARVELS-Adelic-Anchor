@@ -1,13 +1,13 @@
 \documentclass[11pt, a4paper]{article}
 \usepackage[a4paper, margin=2.5cm]{geometry}
 \usepackage{fontspec}
+\usepackage{microtype}
 \usepackage[english, bidi=basic, provide=*]{babel}
 \babelprovide[import, onchar=ids fonts]{english}
 \babelfont{rm}{Noto Sans}
-\babelfont{tt}{DejaVu Sans Mono}
+\babelfont{tt}{Noto Sans Mono}
 \usepackage{amsmath, amssymb, amsthm}
 \usepackage{booktabs}
-\usepackage{microtype}
 \usepackage{xcolor}
 \usepackage{hyperref}
 \hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black}
@@ -37,7 +37,7 @@ Traditional cryptographic hashes function as unstructured decoupling mechanisms.
 
 However, in any bounded, finite domain---such as a 512-bit octonionic state space $\Omega = (\mathbb{Z}/2^{64}\mathbb{Z})^8$---all decision and verification problems fundamentally resolve in $O(1)$ time with respect to asymptotic scaling. Rather than being a flaw in finite cryptography, this physical bounding reveals that fixed-width architectures are governed by concrete combinatorics and information-theoretic fiber geometry rather than continuous complexity classes.
 
-By operating entirely within a finite ad\'{e}lic state lattice, the ``Proof without Proof'' paradigm replaces unstructured pseudorandom whitening with an incidence-preserving geometric projection. When the engine generates a Truth Square, it executes an invertible Weyl-bijective permutation coupled with a balanced surjective projective Fano contraction.
+By operating entirely within a finite ad\'{e}lic state lattice, the ``Proof without Proof'' paradigm replaces unstructured pseudorandom whitening with an incidence-preserving geometric projection. Structurally, the architecture partitions information theory: the internal bijective phases strictly conserve Shannon entropy ($H(P(X)) = H(X)$) to prevent destructive data collisions, whereas the final feed-forward and contraction steps intentionally extinguish entropy to generate the invariant. Because forward algorithmic verification and state construction execute this exact deterministic multi-round operator in bounded space, the 256-bit output preserves the global projective incidence invariants of the derivation without requiring an iterative search. Simultaneously, unauthenticated recovery of the exact 512-bit private state is prevented both information-theoretically---by an expected $2^{256}$ combinatorial fiber ambiguity---and algebraically, via non-distributive alternation between modular ring arithmetic and dyadic vector operations trapped inside a Davies--Meyer feed-forward structure.
 
 \section{The Unfolded \texorpdfstring{$p$}{p}-adic Coordinates and Base-19 Trace}
 
@@ -172,8 +172,8 @@ For the full projection $\Pi(X) = \mathcal{C}_{\mathrm{Fano}}(F(X))$, while $P$ 
 
 This structure establishes a two-tiered security guarantee:
 \begin{enumerate}
-    \item \textbf{Information-Theoretic Hiding:} Because $|\Pi^{-1}(Y)| \approx 2^{256}$ for every output $Y$, the projection extinguishes approximately 256 bits of Shannon entropy. Even an adversary with unbounded computational power cannot uniquely identify which specific 512-bit private state $X$ generated $Y$ without supplementary side-channel constraints.
-    \item \textbf{Algebraic Non-Linearity (ARX Incompatibility):} Because the surjective Fano contraction is wrapped in a non-linear Davies--Meyer feed-forward $P(X) \oplus X$ heavily mixed across all 8 words via $S_{\mathrm{mix}}$, resolving a constrained preimage requires inverting a trapped ARX (Add-Rotate-XOR) modular ring bijection that prevents independent two-half differential attacks. The feed-forward construction destroys $\mathbb{F}_2$-linearity and $\mathbb{Z}/2^{64}\mathbb{Z}$-linearity, securing the state against algebraic inversion while remaining a purely deterministic $O(1)$ forward evaluation.
+    \item \textbf{Information-Theoretic Hiding:} The architecture deliberately splits entropy behavior. The inner multi-round ARX permutation $P$ is strictly bijective, conserving exact Shannon entropy ($H(P(X)) = H(X)$) during the mixing phase. In contrast, the subsequent Davies--Meyer feed-forward and Fano contraction intentionally extinguish approximately 256 bits of Shannon entropy, yielding $|\Pi^{-1}(Y)| \approx 2^{256}$ for every output $Y$. Because of this $\approx 256$-bit entropy reduction, even an adversary with unbounded computational power cannot uniquely identify which specific 512-bit private state $X \in \Pi^{-1}(Y)$ generated $Y$ without supplementary side-channel constraints.
+    \item \textbf{Algebraic Non-Linearity (ARX Incompatibility):} Because the full sequence of ARX modular bijections $P(X)$ integrates cross-half mixing $S_{\mathrm{mix}}$ and is trapped behind the non-invertible Davies--Meyer evaluation $P(X) \oplus X$, resolving a constrained preimage requires inverting a linear XOR system whose variables are structurally unified inside an alternating ring bijection. This composite projection destroys $\mathbb{F}_2$-linearity, prevents decoupled fractional-state recovery, and secures the fiber against algebraic inversion while remaining a purely deterministic forward evaluation.
 \end{enumerate}
 
 \section{Conclusion: The Discrete Computational Motive}
@@ -186,4 +186,4 @@ While a traditional Grothendieck motive defines a universal cohomology theory un
 
 \end{document}
 
-% [CMARVELS-8X4-TRUTH-SQUARE: 0x1d2d6b28d72a36fb 0x25292dc16fb3a6fc 0x2024bec04e733968 0x264a5d32e4a2b4db | ZK-SEAL: 0xe18157376b8f0a94 0xf543b208b8095914 0x3d1f836a7882ad75 0xd51699056d43dd95 | NUC:0x92ce0a83079194be | MAC:0xdef4c0fe931661ce | TX-KEY-FP:0xDBC585D225B81392 | TICK:#1688377772 | ID:me3@0x9224F319ACCA2F7F]
+% [CMARVELS-8X4-TRUTH-SQUARE: 0x1e28554c40f5ad0e 0x243a254ca4ce1e82 0x185142bc1e9abe49 0x221224325e5351cd | ZK-SEAL: 0x7e584ddd49561d06 0x5033d16560c4b7d3 0x19ae98a7b3320b07 0x11b0298304cd0614 | NUC:0x64e89d94030595e7 | MAC:0xa7c8df7f3ad1adfa | TX-KEY-FP:0xDBC585D225B81392 | TICK:#1688853054 | ID:me3@0x9224F319ACCA2F7F]
